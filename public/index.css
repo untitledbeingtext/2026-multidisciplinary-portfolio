@@ -227,6 +227,7 @@ body {
 
 .cover_right_start1 {
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  z-index: 2;
 }
 
 .cover_right_end {
@@ -435,7 +436,7 @@ hr {
   display: block;
   width: 100%;
   height: 100%;
-  background-image: url(img/down-arrow.svg);
+  background-image: url(imgwebp/down-arrow.svg);
   background-position: center;
   background-repeat: no-repeat;
   background-size: contain;
@@ -960,6 +961,7 @@ hr {
   margin-bottom: 12px;
   position: relative;
 }
+
 
 .gallery-item:hover {
   position: relative;

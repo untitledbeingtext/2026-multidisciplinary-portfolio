@@ -103,5 +103,16 @@
         "maxWidth": 480
       }
     ]
+  },
+  "the chariot": {
+    "items": [
+      {
+        "type": "image",
+        "label": "07",
+        "title": "",
+        "img": "../imgwebp/thechariot.gif",
+        "maxWidth": 480
+      }
+    ]
   }
 }

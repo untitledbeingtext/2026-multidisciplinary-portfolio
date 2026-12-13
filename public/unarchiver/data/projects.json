@@ -20,44 +20,14 @@
   ],
   "projects": [
     {
-      "id": "behance_2025",
+      "id": "the chariot",
       "posted": true,
-      "title": "MULTI-DESIGN PORTFOLIO",
-      "description": "Behance portfolio",
-      "year": "2025",
-      "date": "Sep 2025",
-      "url": "https://www.behance.net/gallery/235634995/2025-MULTI-DESIGN-PORTFOLIO",
-      "dataFile": "./data/projects/behance_2025.json"
-    },
-    {
-      "id": "untitled_being_2026",
-      "posted": true,
-      "title": "UNTITLED_BEING.TXT",
-      "description": "Web design / portfolio",
+      "title": "the chariot",
+      "description": "animation",
       "year": "2026",
-      "date": "Aug 2026",
-      "url": "https://2026-multidisciplinary-portfolio.giaophng26.workers.dev/",
-      "dataFile": "./data/projects/untitled_being_2026.json"
-    },
-    {
-      "id": "ascii_experiment",
-      "posted": false,
-      "title": "NOTES FROM UNDERGROUND",
-      "description": "web design / journal / experiment",
-      "year": "2026",
-      "date": "Oct 2026",
-      "url": "https://untitledbeingtext.github.io/Notes-From-Underground/",
-      "dataFile": "./data/projects/ascii_experiment.json"
-    },
-    {
-      "id": "mong_cheese",
-      "posted": true,
-      "title": "MỌNG CHEESE",
-      "description": "experiment / branding / business operations practicum",
-      "year": "2025",
-      "date": "Mar 2025",
-      "url": "https://www.instagram.com/mongcheese.sg/",
-      "dataFile": "./data/projects/mong_cheese.json"
+      "date": "Nov 2026",
+      "url": "",
+      "dataFile": "./data/projects/illustrations.json"
     },
     {
       "id": "the_witch",
@@ -78,6 +48,26 @@
       "date": "Nov 2026",
       "url": "",
       "dataFile": "./data/projects/illustrations.json"
+    },
+    {
+      "id": "ascii_experiment",
+      "posted": false,
+      "title": "NOTES FROM UNDERGROUND",
+      "description": "web design / journal / experiment",
+      "year": "2026",
+      "date": "Oct 2026",
+      "url": "https://untitledbeingtext.github.io/Notes-From-Underground/",
+      "dataFile": "./data/projects/ascii_experiment.json"
+    },
+    {
+      "id": "untitled_being_2026",
+      "posted": true,
+      "title": "UNTITLED_BEING.TXT",
+      "description": "Web design / portfolio",
+      "year": "2026",
+      "date": "Aug 2026",
+      "url": "https://2026-multidisciplinary-portfolio.giaophng26.workers.dev/",
+      "dataFile": "./data/projects/untitled_being_2026.json"
     },
     {
       "id": "Le pettit prince",
@@ -105,9 +95,29 @@
       "title": "gradient maping",
       "description": "illustrations / experiment",
       "year": "2026",
-      "date": "Jun 2016",
+      "date": "Jun 2026",
       "url": "",
       "dataFile": "./data/projects/illustrations.json"
+    },
+    {
+      "id": "behance_2025",
+      "posted": true,
+      "title": "MULTI-DESIGN PORTFOLIO",
+      "description": "Behance portfolio",
+      "year": "2025",
+      "date": "Sep 2025",
+      "url": "https://www.behance.net/gallery/235634995/2025-MULTI-DESIGN-PORTFOLIO",
+      "dataFile": "./data/projects/behance_2025.json"
+    },
+    {
+      "id": "mong_cheese",
+      "posted": true,
+      "title": "MỌNG CHEESE",
+      "description": "experiment / branding / business operations practicum",
+      "year": "2025",
+      "date": "Mar 2025",
+      "url": "https://www.instagram.com/mongcheese.sg/",
+      "dataFile": "./data/projects/mong_cheese.json"
     },
     {
       "id": "food fair",
